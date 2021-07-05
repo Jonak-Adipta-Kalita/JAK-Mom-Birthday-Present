@@ -1,0 +1,27 @@
+{
+  "name": "jak-birthday-wish-prog-3",
+  "version": "1.0.0",
+  "description": "A program I made for my Mom's Birthday!!",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon ./index.js localhost 3000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jonak-Adipta-Kalita/JAK-Birthday-Wish-Prog-3.git"
+  },
+  "keywords": [],
+  "author": "Jonak Adipta Kalita",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Jonak-Adipta-Kalita/JAK-Birthday-Wish-Prog-3/issues"
+  },
+  "homepage": "https://github.com/Jonak-Adipta-Kalita/JAK-Birthday-Wish-Prog-3#readme",
+  "devDependencies": {
+    "nodemon": "^2.0.9"
+  },
+  "dependencies": {
+    "express": "^4.17.1"
+  }
+}
