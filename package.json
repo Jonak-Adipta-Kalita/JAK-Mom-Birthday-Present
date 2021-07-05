@@ -4,14 +4,13 @@
   "description": "A program I made for my Mom's Birthday!!",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon ./index.js localhost 3000",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "nodemon ./index.js localhost 3000"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Jonak-Adipta-Kalita/JAK-Birthday-Wish-Prog-3.git"
   },
-  "keywords": [],
+  "keywords": ["happy", "birthday", "day", "to", "you", "mom", ":)"],
   "author": "Jonak Adipta Kalita",
   "license": "ISC",
   "bugs": {
